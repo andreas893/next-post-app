@@ -17,8 +17,14 @@ export default function Nav() {
       <Link href="/posts" className={`${styles.navLink} ${pathname === "/posts" ? styles.active : ""}`}>
         Posts
       </Link>
+      <Link href="/users" className={`${styles.navLink} ${pathname === "/users" ? styles.active : ""}`}>
+        Users
+      </Link>
       <Link href="/posts/create" className={`${styles.navLink} ${pathname === "/posts/create" ? styles.active : ""}`}>
         New Post
+      </Link>
+      <Link href="/users/create" className={`${styles.navLink} ${pathname === "/users/create" ? styles.active : ""}`}>
+        New User
       </Link>
     </nav>
   );
